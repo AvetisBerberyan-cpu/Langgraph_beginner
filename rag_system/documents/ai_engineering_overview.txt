@@ -1,0 +1,14 @@
+AI engineering is the practice of turning machine learning and language model capabilities into reliable software systems.
+
+An AI engineer usually works across prompting, model selection, evaluation, data pipelines, retrieval, orchestration, deployment, and monitoring.
+
+Unlike pure research, AI engineering focuses on product constraints such as latency, cost, safety, observability, and user experience.
+
+Common responsibilities include:
+- building prompt pipelines
+- creating retrieval-augmented generation systems
+- defining structured outputs
+- evaluating model quality with test cases
+- monitoring failures and regressions in production
+
+A strong AI engineering workflow treats models as one component inside a larger system rather than as the whole application.

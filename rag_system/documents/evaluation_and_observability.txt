@@ -1,0 +1,15 @@
+Evaluation is one of the most important parts of AI engineering.
+
+A team should test whether a system is correct, useful, safe, and consistent before and after deployment.
+
+Common evaluation approaches include:
+- golden question-and-answer sets
+- rubric-based grading
+- pairwise response comparison
+- retrieval relevance checks
+- latency and cost tracking
+
+Observability means collecting enough signals to understand why the system behaved the way it did.
+Examples include prompt logs, retrieved chunks, model outputs, tool traces, user feedback, and error reports.
+
+Without evaluation and observability, it is difficult to improve an AI system in a reliable way.

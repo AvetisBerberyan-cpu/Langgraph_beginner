@@ -1,0 +1,13 @@
+Agent workflows use language models to decide what steps to take in order to complete a task.
+
+In AI engineering, an agent often combines:
+- reasoning over the current state
+- tool calling
+- memory or conversation history
+- retrieval from documents or databases
+- control flow across multiple steps
+
+LangGraph is useful for agent workflows because it makes state transitions explicit.
+Developers can define nodes for actions such as retrieval, tool execution, validation, or response generation.
+
+This graph-based approach helps with debugging, testing, and building loops or conditional branches in complex applications.

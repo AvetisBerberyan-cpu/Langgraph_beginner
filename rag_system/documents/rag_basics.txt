@@ -1,0 +1,11 @@
+Retrieval-augmented generation, or RAG, is a pattern where a system retrieves relevant external knowledge before asking a language model to answer.
+
+The typical RAG pipeline has four stages:
+1. ingest documents
+2. split documents into chunks
+3. embed and store the chunks in a vector store
+4. retrieve the most relevant chunks for a user query
+
+RAG is useful because it can ground answers in specific documents, reduce hallucinations, and let applications work with private or frequently updated data.
+
+Important design choices include chunk size, chunk overlap, metadata quality, embedding model choice, retrieval strategy, and answer prompting.
